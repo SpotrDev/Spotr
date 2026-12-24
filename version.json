@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
+  "version": "Pre-release 1",
   "releaseUrl": "https://github.com/SpotrDev/Spotr/releases",
-  "patchNotes": "• Added global airline & aircraft dataset\n• Added multi-line search bar\n• Improved scrollbar and text alignment"
+  "patchNotes": "First pre-release. 38000+ aircraft, basic filtering and other UI stuff"
 }
