@@ -1,0 +1,36 @@
+# Build outputs & packaged releases
+Spotr_Release
+Spotr_Windows.zip
+Spotr_.zip
+.love
+.exe
+.dll
+old releases
+
+# Note Keep data_patch.zip tracked if you host patches directly in main,
+# or uncomment the line below if you attach data_patch.zip to GitHub Releases instead
+# data_patch.zip
+
+# Local user saves, catch logs, and user-dropped photos
+save
+saves
+catch_photos
+.sav
+data_version.txt
+data_patch.sha256
+version_check.json
+data_patch_temp.zip
+
+# Python & data build caches
+__pycache__
+.py[cod]
+.sqlite
+.db
+.env
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode
+.idea
