@@ -1,4 +1,3 @@
-
 Spotr
 
 A desktop planespotting app built with LÖVE (Love2D). Has some cool stuff, including:
@@ -18,3 +17,11 @@ note: you'll probs get a popup saying something about windows defense and stuff.
 Your caught planes and photos are saved locally on your PC, so downloading a new version of Spotr.exe won't wipe anything.
 
 game location is: %APPDATA%\LOVE\Spotr\
+
+Airline and fleet data is compiled from the following public aviation databases:
+- OpenFlights (airline names, ICAO codes, and countries)
+- OpenSky Network (aircraft registrations, type codes, serial numbers, and history)
+- ADS-B Exchange (Mode-S operator database)
+- FAA Aircraft Registry (US N-number fleet and model records)
+
+Airline logos and aircraft type icons are property of their respective airlines and manufacturers, used here for identification purposes only.
