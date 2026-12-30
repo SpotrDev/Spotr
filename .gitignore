@@ -6,6 +6,7 @@ Spotr_.zip
 .exe
 .dll
 old releases
+_build_stage/
 
 # Note Keep data_patch.zip tracked if you host patches directly in main,
 # or uncomment the line below if you attach data_patch.zip to GitHub Releases instead
