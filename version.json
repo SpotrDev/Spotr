@@ -1,8 +1,8 @@
 {
-  "version": "Pre-release 1",
-  "patchNotes": "- Initial pre-release build",
-  "releaseUrl": "https://github.com",
+  "version": "Pre-release 1.1",
+  "patchNotes": "- Test pre-release build",
+  "releaseUrl": "https://github.com/SpotrDev/Spotr",
   "dataVersion": 1,
-  "dataPatchUrl": "https://github.com",
-  "dataSha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  "dataPatchUrl": "https://github.com/SpotrDev/Spotr",
+  "dataSha256": "655473dd8902493fbc72a8f074434ee99123669b932c07763befd4dd377a99c6"
 }
