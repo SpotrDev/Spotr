@@ -15,8 +15,6 @@ How to install (Windows only atm sorry!)
    
 note: you'll probs get a popup saying something about windows defense and stuff. click More info -> Run anyway.
 
-Where saves are stored
+Your caught planes and photos are saved locally on your PC, so downloading a new version of Spotr.exe won't wipe anything.
 
-Your caught planes and photos are saved locally on your PC, so downloading a new version of Spotr.exe won't wipe anything:
-
-game file is: %APPDATA%\LOVE\Spotr\
+game location is: %APPDATA%\LOVE\Spotr\
