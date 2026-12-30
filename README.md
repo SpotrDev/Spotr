@@ -12,6 +12,7 @@ How to install (Windows only atm sorry!)
 1. Go to the Releases page and download the most current Windows zip.
 2. Right-click the zip and hit Extract All into a folder.
 3. Open the folder and run Spotr.exe.
+   
 note: you'll probs get a popup saying something about windows defense and stuff. click More info -> Run anyway.
 
 Where saves are stored
