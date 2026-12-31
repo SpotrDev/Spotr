@@ -1,10 +1,13 @@
 Spotr
 
+**This is a pre-release. The fleet database has gaps and errors, so please report anything wrong or missing under Issues on GitHub.**
+
 A desktop planespotting app built with LÖVE (Love2D). Has some cool stuff, including:
 - airline fleets
 - log catches and add photos to them
+- a logbook of your catches
 - filter/sort and fun stats
-- and some other stuff coming soon (travel log along the lines of flighty or myflightradar24, a logbook of catches in addition to the current pokedexish setup, etc)
+- coming soon: a travel log (along the lines of Flighty or myFlightradar24)
 
 How to install (Windows only atm sorry!)
 
@@ -21,7 +24,9 @@ game location is: %APPDATA%\LOVE\Spotr\
 Airline and fleet data is compiled from the following public aviation databases:
 - OpenFlights (airline names, ICAO codes, and countries)
 - OpenSky Network (aircraft registrations, type codes, serial numbers, and history)
-- ADS-B Exchange (Mode-S operator database)
 - FAA Aircraft Registry (US N-number fleet and model records)
+
+Data courtesy of ADS-B Exchange.
+Background photo courtesy of Thatflyerguy.
 
 Airline logos and aircraft type icons are property of their respective airlines and manufacturers, used here for identification purposes only.
