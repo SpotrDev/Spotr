@@ -19,7 +19,7 @@ note: you'll probs get a popup saying something about windows defense and stuff.
 
 Your caught planes and photos are saved locally on your PC, so downloading a new version of Spotr.exe won't wipe anything.
 
-game location is: %APPDATA%\LOVE\Spotr\
+Your catches and photos are saved in: %APPDATA%\Spotr\
 
 Airline and fleet data is compiled from the following public aviation databases:
 - OpenFlights (airline names, ICAO codes, and countries)
