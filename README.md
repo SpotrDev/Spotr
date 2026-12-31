@@ -1,6 +1,6 @@
 Spotr
 
-**This is a pre-release. The fleet database has gaps and errors, so please report anything wrong or missing under Issues on GitHub.**
+**This is a pre-release. The fleet database has gaps and errors, so please report anything wrong or missing under Issues on GitHub, or to me on Discord.**
 
 A desktop planespotting app built with LÖVE (Love2D). Has some cool stuff, including:
 - airline fleets
