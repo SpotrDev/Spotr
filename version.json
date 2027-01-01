@@ -1,6 +1,7 @@
 {
   "version": "Pre-release 2",
   "patchNotes": "- Test pre-release build",
+  "dataNotes": "- Delta retired fleet\n- Fixed logos"
   "releaseUrl": "https://github.com/SpotrDev/Spotr",
   "dataVersion": 1,
   "dataPatchUrl": "https://github.com/SpotrDev/Spotr",
