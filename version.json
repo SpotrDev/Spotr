@@ -1,7 +1,7 @@
 {
   "version": "Pre-release 2",
   "patchNotes": "- Test pre-release build",
-  "dataNotes": "- Delta retired fleet\n- Fixed logos"
+  "dataNotes": "- Added more manual overrides\n- Better historic fleet management\n- TAAG Angola Airlines fleet accuracy improvements\n- Reclassified some private aircraft misfiled under Alaska and Delta airlines"
   "releaseUrl": "https://github.com/SpotrDev/Spotr",
   "dataVersion": 2,
   "dataPatchUrl": "https://github.com/SpotrDev/Spotr",
