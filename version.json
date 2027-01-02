@@ -1,8 +1,8 @@
 {
-  "version": "Pre-release 2",
-  "patchNotes": "- Test pre-release build",
-  "dataNotes": "- Added more manual overrides\n- Better historic fleet management\n- TAAG Angola Airlines fleet accuracy improvements\n- Reclassified some private aircraft misfiled under Alaska and Delta airlines"
-  "releaseUrl": "https://github.com/SpotrDev/Spotr",
+  "version": "Pre-release 3",
+  "patchNotes": "- Fixed logbook navigation bug (getting stuck in collection)\n- Data improvements:\n   - Added more manual overrides\n   - Better historic fleet management\n   - TAAG Angola Airlines fleet accuracy improvements\n   - Reclassified some private aircraft misfiled under Alaska and Delta airlines",
+  "dataNotes": "No data releases right now."
+  "releaseUrl": "https://github.com/SpotrDev/Spotr/releases/tag/PR3",
   "dataVersion": 2,
   "dataPatchUrl": "https://github.com/SpotrDev/Spotr",
   "dataSha256": "92b9c39cb650b0e8e3d1b067607cda430b3c0015634b7fe67b2a60be568d4445"
